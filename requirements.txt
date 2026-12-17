@@ -1,0 +1,21 @@
+# Data ingestion
+kagglehub
+
+# Distributed processing and machine learning
+pyspark
+xgboost==3.4.1
+
+# Numerical computing and Spark / Arrow interoperability
+numpy
+pandas<3
+pyarrow
+
+# Experiment tracking and hyperparameter optimization
+mlflow
+optuna
+
+# Visualization
+matplotlib
+
+# Notebook environment
+jupyter

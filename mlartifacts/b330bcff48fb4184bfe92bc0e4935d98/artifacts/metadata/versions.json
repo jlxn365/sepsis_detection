@@ -1,0 +1,11 @@
+{
+  "python": "3.14.10",
+  "spark": "4.3.0",
+  "pyspark": "4.3.0",
+  "xgboost": "3.4.1",
+  "mlflow": "3.18.1",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "pyarrow": "26.0.1",
+  "matplotlib": "3.11.2"
+}

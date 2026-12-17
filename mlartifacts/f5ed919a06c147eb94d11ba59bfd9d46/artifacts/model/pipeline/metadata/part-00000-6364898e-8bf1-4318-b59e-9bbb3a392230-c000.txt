@@ -1,0 +1,1 @@
+{"class":"pyspark.ml.pipeline.PipelineModel","timestamp":1797267439662,"sparkVersion":"4.3.0","uid":"PipelineModel_21b0e316d883","paramMap":{"stageUids":["SQLTransformer_643157486a9e","VectorAssembler_6ecda52dc58c","SparkXGBClassifier_52aab7e04308"],"language":"Python"},"defaultParamMap":{}}
